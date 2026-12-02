@@ -1,0 +1,1 @@
+var e=document.querySelectorAll(`[data-motion]`);if(`IntersectionObserver`in window&&e.length){document.documentElement.classList.add(`lx-io`);let t=new IntersectionObserver(e=>{for(let t of e)t.target.classList.toggle(`is-inview`,t.isIntersecting)},{rootMargin:`80px 0px`});e.forEach(e=>t.observe(e))}
