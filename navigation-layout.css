@@ -1,1 +1,1 @@
-@media(max-width:50rem){.site-header__bar{flex-wrap:wrap;align-items:flex-start}.site-nav{max-width:100%}.site-nav ul{flex-wrap:wrap;row-gap:.2rem}}
+/* Phone header rules moved to src/styles/global.css (Menu button). */
