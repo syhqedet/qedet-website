@@ -1,0 +1,323 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0d0e10"><script>
+      // Motion gate: the scroll-reveal start state applies only under html.js.
+      // If the reveal script has not run within 3 s, drop the gate so content never stays hidden.
+      (function (d) {
+        d.classList.add('js');
+        setTimeout(function () { if (!d.classList.contains('reveal-ready')) d.classList.remove('js'); }, 3000);
+      })(document.documentElement);
+    </script><title>Equipment Finance vs. MCA: A Field Guide for Brokers | Qedet</title><meta name="description" content="Compare equipment finance with an MCA, run the payment, loan-to-value, DSCR and sale-leaseback math, and qualify the borrower, the asset and the seller."><link rel="canonical" href="https://qedet.com/blog/equipment-finance-guide-for-mca-brokers"><meta property="og:title" content="Equipment Finance vs. MCA: A Field Guide for Brokers | Qedet"><meta property="og:description" content="Compare equipment finance with an MCA, run the payment, loan-to-value, DSCR and sale-leaseback math, and qualify the borrower, the asset and the seller."><meta property="og:image" content="https://qedet.com/images/scorecard/q03-editorial.webp"><meta property="og:type" content="article"><meta property="og:url" content="https://qedet.com/blog/equipment-finance-guide-for-mca-brokers"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/png" href="/images/favicon-32x32.png"><link rel="apple-touch-icon" href="/images/screen-shot-2023-02-20-at-12-47-43-pm.png"><link rel="sitemap" href="/sitemap.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap"><script>(function(){const GA_ID = "G-5XYV61TENR";
+const HUBSPOT_ID = "39496615";
+const LIVE_HOSTS = ["qedet.com","www.qedet.com"];
+
+    (function () {
+      if (LIVE_HOSTS.indexOf(location.hostname) === -1) return;
+      function load(src, id) {
+        var s = document.createElement('script');
+        s.async = true; s.src = src; if (id) s.id = id;
+        document.head.appendChild(s);
+      }
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      window.gtag('config', GA_ID);
+      load('https://www.googletagmanager.com/gtag/js?id=' + GA_ID);
+      load('https://js.hs-scripts.com/' + HUBSPOT_ID + '.js', 'hs-script-loader');
+    })();
+  })();</script><link rel="stylesheet" href="/navigation-layout.css"><style>.article-cover[data-astro-cid-kai4tznv]{border-top:4px solid var(--qedet-blue);width:100%;height:auto}.byline[data-astro-cid-kai4tznv]{margin-top:var(--cds-spacing-06);color:var(--cds-text-secondary);flex-wrap:wrap;gap:.6rem 1rem;display:flex}
+</style><link rel="stylesheet" href="/_astro/Base.lurZHROc.css"></head><body><a class="skip-link" href="#main">Skip to main content</a><div class="top-rule" aria-hidden="true"></div><header class="site-header"><div class="container"><div class="inner site-header__bar"><a class="brand" href="/" aria-label="Qedet home"><span class="brand__mark" aria-hidden="true"></span><span aria-hidden="true">Qedet</span></a><div class="site-header__tools"><a class="btn btn--primary site-header__cta" href="https://calendly.com/qedet/30min">Book a Demo</a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle__mark" aria-hidden="true"></span><span class="nav-toggle__label">Menu</span></button></div><nav class="site-nav" id="site-nav" aria-label="Main"><ul><li><a href="/for-brokers">For Brokers</a></li><li><a href="/for-funders">For Funders</a></li><li><a href="/blog">The Scorecard</a></li><li><a href="https://workspace.qedet.com">Log In</a></li><li class="site-nav__cta"><a class="btn btn--primary" href="https://calendly.com/qedet/30min">Book a Demo <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18 6l-1.43 1.393L24.15 15H4v2h20.15l-7.58 7.573L18 26l10-10L18 6z" fill-rule="evenodd"></path></svg></a></li></ul></nav></div></div></header><script type="module">var e=document.querySelector(`.site-header`),t=e?.querySelector(`.nav-toggle`),n=t?.querySelector(`.nav-toggle__label`);if(e&&t){e.dataset.nav=`ready`;let r=r=>{e.classList.toggle(`is-open`,r),t.setAttribute(`aria-expanded`,String(r)),n&&(n.textContent=r?`Close`:`Menu`)};t.addEventListener(`click`,()=>r(!e.classList.contains(`is-open`))),document.addEventListener(`keydown`,n=>{n.key===`Escape`&&e.classList.contains(`is-open`)&&(r(!1),t.focus())}),window.matchMedia(`(min-width: 50.0625rem)`).addEventListener(`change`,e=>{e.matches&&r(!1)})}</script><main id="main" tabindex="-1"><article><header class="section hero grid-bg" data-astro-cid-kai4tznv><div class="container" data-astro-cid-kai4tznv><div class="inner hero__grid" data-astro-cid-kai4tznv><div data-astro-cid-kai4tznv><p class="kicker" data-astro-cid-kai4tznv>Small Business Lending</p><h1 class="page-title hero__title" data-astro-cid-kai4tznv>Equipment Finance for MCA Brokers: A Field Guide</h1><p class="byline meta" data-astro-cid-kai4tznv><span data-astro-cid-kai4tznv>John Lynch</span><time datetime="2026-12-08" data-astro-cid-kai4tznv>December 8, 2026</time></p></div><img class="article-cover" src="/images/scorecard/q03-editorial.webp" alt="Two grey industrial machines joined by a shaft with amber couplings, set against a blue field." width="1440" height="810" fetchpriority="high" data-astro-cid-kai4tznv></div></div></header><div class="section section--tight"><div class="container"><div class="inner"><div class="prose"><link rel="stylesheet" href="/styles/equipment-finance-guide.css">
+<div class="efg">
+<p>A merchant you have funded before calls with a new request. The owner wants a truck, or a machine for the shop. An MCA funds working capital against future receivables. A truck is a specific business asset, and equipment finance is the product built around one.</p>
+<p>Equipment finance gives you access to a different credit box, longer-duration financing and more deals inside merchant relationships you already have. Before you submit, qualify three things: the borrower, the asset and the seller. Start with what the merchant intends to do with the capital.</p>
+<p>The rates, terms, advance rates, credit tiers and turnaround times below are illustrative. They are screening examples, not verified lender credit policies or live rates.</p>
+<h2 id="equipment-finance-vs-mca">Equipment finance vs. MCA</h2>
+<p>An MCA funder buys future receivables and pays the merchant. An equipment lender looks at credit, repayment capacity and the equipment, and typically pays the seller.</p>
+<div class="table-wrap" role="region" aria-label="Equipment finance compared with a merchant cash advance" tabindex="0">
+<table>
+<thead><tr><th scope="col">Attribute</th><th scope="col">Equipment finance</th><th scope="col">Merchant cash advance</th></tr></thead>
+<tbody>
+<tr><td>Basis</td><td>Credit, repayment capacity and equipment</td><td>Purchase of future receivables</td></tr>
+<tr><td>Purpose</td><td>Specific business asset</td><td>Working capital</td></tr>
+<tr><td>Duration</td><td>24–84 months</td><td>3–18 months estimated</td></tr>
+<tr><td>Payments</td><td>Typically monthly</td><td>Typically daily or weekly</td></tr>
+<tr><td>Pricing</td><td>Interest rate or lease payment</td><td>Factor rate</td></tr>
+<tr><td>Security</td><td>Financed equipment</td><td>Primarily receivables</td></tr>
+<tr><td>Down payment</td><td>0–30%+ depending on policy</td><td>Generally none</td></tr>
+<tr><td>Funding recipient</td><td>Typically seller</td><td>Merchant</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="compare-payments-and-financing-costs">Compare payments and financing costs</h2>
+<p>Put the same amount of capital through both structures. The calculator opens on a $50,000 purchase with no merchant contribution, a 60-month loan at 12% and an MCA at a 1.35 factor over an estimated 9 months. At those inputs the loan payment is $1,112 a month and the average MCA remittance is $7,500 a month, a difference of $6,388. Total financing cost is $16,733 on the loan and $17,500 on the MCA. Move the sliders to match your deal.</p>
+<div class="efg-panel efg-tool">
+<div id="priceControls"></div>
+<div class="efg-minor"><span>Amount financed in both scenarios</span><output id="financed"></output></div>
+<div class="efg-grid">
+<div>
+<h3>Equipment loan</h3>
+<div id="loanControls"></div>
+<p class="efg-label">Monthly payment</p>
+<output class="efg-metric" id="loanPayment"></output>
+<div class="efg-minor"><span>Total financing cost</span><output id="loanCost"></output></div>
+<div class="efg-minor"><span>Total repayment</span><output id="loanTotal"></output></div>
+</div>
+<div>
+<h3>Merchant cash advance</h3>
+<div id="mcaControls"></div>
+<p class="efg-label">Average monthly remittance</p>
+<output class="efg-metric" id="mcaPayment"></output>
+<div class="efg-minor"><span>Total financing cost</span><output id="mcaCost"></output></div>
+<div class="efg-minor"><span>Total purchased amount</span><output id="mcaTotal"></output></div>
+</div>
+</div>
+<h3>Monthly cash flow commitment</h3>
+<div class="efg-barrow"><span>Equipment</span><div class="efg-track" aria-hidden="true"><div class="efg-fill" id="loanBar"></div></div><output id="loanBarLabel"></output></div>
+<div class="efg-barrow"><span>MCA</span><div class="efg-track" aria-hidden="true"><div class="efg-fill efg-fill--mca" id="mcaBar"></div></div><output id="mcaBarLabel"></output></div>
+<div class="efg-callout">
+<p class="efg-label">Monthly difference during overlapping financing periods</p>
+<output class="efg-metric" id="paymentGap"></output>
+<output id="gapLabel"></output>
+</div>
+</div>
+<p class="efg-note">Illustrative fully amortizing loan; excludes fees, residuals and early termination charges. MCA duration and remittances may vary with revenue. A factor rate is not an annual interest rate.</p>
+<h2 id="three-underwriting-dimensions">Three underwriting dimensions</h2>
+<p>An equipment lender reviews three parts of the deal: the borrower, the equipment and the seller.</p>
+<div class="efg-grid efg-grid--3">
+<div>
+<h3>Borrower</h3>
+<ul>
+<li>Personal and commercial credit</li>
+<li>Comparable borrowing history</li>
+<li>Time in business</li>
+<li>Debt service capacity</li>
+<li>Industry experience</li>
+</ul>
+</div>
+<div>
+<h3>Equipment</h3>
+<ul>
+<li>Type and purchase price</li>
+<li>Market value</li>
+<li>Age and condition</li>
+<li>Remaining useful life</li>
+<li>Resale market</li>
+</ul>
+</div>
+<div>
+<h3>Seller</h3>
+<ul>
+<li>Dealer or private party</li>
+<li>Seller legitimacy</li>
+<li>Ownership and liens</li>
+<li>Payment method</li>
+<li>Delivery requirements</li>
+</ul>
+</div>
+</div>
+<p>The tiers below show one way a lender can sort credit. Use them to screen a deal before you submit it.</p>
+<div class="table-wrap" role="region" aria-label="Illustrative credit tiers" tabindex="0">
+<table>
+<thead><tr><th scope="col">Illustrative tier</th><th scope="col">A credit</th><th scope="col">B credit</th><th scope="col">C credit</th></tr></thead>
+<tbody>
+<tr><td>FICO</td><td>700+</td><td>650–699</td><td>600–649</td></tr>
+<tr><td>Time in business</td><td>3–5+ years</td><td>2+ years</td><td>1+ year</td></tr>
+<tr><td>Annual rate</td><td>7–10%</td><td>10–16%</td><td>16–25%+</td></tr>
+<tr><td>Term</td><td>48–84 months</td><td>36–60 months</td><td>24–48 months</td></tr>
+<tr><td>Down payment</td><td>0–5%</td><td>0–10%</td><td>10–25%+</td></tr>
+</tbody>
+</table>
+</div>
+<p class="efg-note">Screening examples only; not verified lender credit policies or live rates. Startup and challenged-credit programs also exist.</p>
+<p><strong>Comparable credit:</strong> Has the merchant previously managed a similar-sized obligation? A successful history of financing $150,000 trucks may strengthen an application for another $150,000 truck.</p>
+<h2 id="equipment-eligibility-and-loan-to-value">Equipment eligibility and loan-to-value</h2>
+<p>Lenders separate equipment with an established resale market from assets with little recovery value.</p>
+<div class="efg-grid">
+<div>
+<h3>Hard collateral</h3>
+<p>Commercial trucks, trailers, excavators, forklifts, agricultural equipment and machinery with an established resale market.</p>
+</div>
+<div>
+<h3>Soft collateral</h3>
+<p>Software, custom fixtures, installation costs and certain technology assets with limited independent recovery value.</p>
+</div>
+</div>
+<p>The purchase price may exceed the lender's verified collateral value. The merchant covers the gap. The calculator opens on a $100,000 purchase price, an $85,000 verified equipment value and an 85% maximum LTV. That gives a potential financed amount of $72,250 and a required merchant contribution of $27,750.</p>
+<div class="efg-panel efg-tool">
+<h3>Loan-to-value calculator</h3>
+<div id="ltvControls"></div>
+<div class="efg-stack" aria-hidden="true"><span id="ltvBar"></span><span id="equityBar"></span></div>
+<div class="efg-key efg-label" aria-hidden="true"><span><i></i>Financed</span><span><i class="efg-key--mca"></i>Merchant contribution</span></div>
+<div class="efg-grid">
+<div><p class="efg-label">Potential financed amount</p><output class="efg-metric" id="ltvAdvance"></output></div>
+<div><p class="efg-label">Required merchant contribution</p><output class="efg-metric" id="ltvEquity"></output></div>
+</div>
+</div>
+<p class="efg-note">Assumes a cap at purchase price and the selected percentage of verified value. Excludes taxes and fees.</p>
+<h2 id="application-only-vs-full-financial-underwriting">Application-only vs. full financial underwriting</h2>
+<p>Your MCA file usually stands on the application and bank statements. An equipment deal goes either to an application-only program or to full financial underwriting, and each asks for a different set of documents.</p>
+<div class="table-wrap" role="region" aria-label="Documents by transaction type" tabindex="0">
+<table>
+<thead><tr><th scope="col">Document</th><th scope="col">MCA</th><th scope="col">Application-only equipment</th><th scope="col">Full financials</th></tr></thead>
+<tbody>
+<tr><td>Signed application / credit authorization</td><td>Required</td><td>Required</td><td>Required</td></tr>
+<tr><td>Bank statements</td><td>Typically 3–6 months</td><td>Conditional</td><td>Frequently</td></tr>
+<tr><td>Equipment quote / seller details</td><td>Not applicable</td><td>Required</td><td>Required</td></tr>
+<tr><td>Business tax returns</td><td>Conditional</td><td>Conditional</td><td>Typically 2–3 years</td></tr>
+<tr><td>P&amp;L and balance sheets</td><td>Conditional</td><td>Conditional</td><td>Historical and interim</td></tr>
+<tr><td>Debt schedule</td><td>Existing positions</td><td>Conditional</td><td>Frequently</td></tr>
+<tr><td>Personal financial statement</td><td>Conditional</td><td>Conditional</td><td>Conditional</td></tr>
+</tbody>
+</table>
+</div>
+<p>Some application-only programs extend to $250,000 or higher. A smaller deal can still require financials if credit, comparable exposure or collateral is insufficient.</p>
+<p>The debt service coverage ratio (DSCR) divides annual cash flow available for debt service by annual debt payments, existing and proposed. The calculator opens on $200,000 of cash flow, $100,000 of existing payments, $30,000 of proposed payments and a 1.25x target. That gives a pro forma DSCR of 1.54x, which meets the target. Maximum new monthly debt service at target is $5,000 before the proposed loan, and remaining monthly capacity is $2,500 after it.</p>
+<div class="efg-panel efg-tool">
+<h3>Debt service coverage calculator</h3>
+<div id="dscrControls"></div>
+<div class="efg-grid">
+<div>
+<p class="efg-label">Pro forma DSCR</p>
+<output class="efg-metric" id="dscrValue"></output>
+<output id="dscrStatus"></output>
+</div>
+<div>
+<p class="efg-label">Maximum new monthly debt service at target (before proposed loan)</p>
+<output class="efg-metric" id="dscrCapacity"></output>
+<p class="efg-label">Remaining monthly capacity after proposed loan</p>
+<output class="efg-metric" id="dscrRemaining"></output>
+</div>
+</div>
+</div>
+<p class="efg-note">Cash flow available for debt service is not gross revenue. Lenders may adjust earnings, leases, MCA remittances and guarantor income differently.</p>
+<h2 id="credit-approval-is-not-funding">Credit approval is not funding</h2>
+<p>An MCA can fund the same or the next business day. An equipment approval still has to clear the seller, the title, insurance and delivery before the lender pays. Set the merchant's expectations on timing from the day you submit.</p>
+<div class="table-wrap" role="region" aria-label="Indicative decision and funding times" tabindex="0">
+<table>
+<thead><tr><th scope="col">Transaction</th><th scope="col">Indicative credit decision</th><th scope="col">Indicative funding from complete submission</th></tr></thead>
+<tbody>
+<tr><td>MCA</td><td>Same day</td><td>Same or next business day</td></tr>
+<tr><td>Application-only equipment</td><td>Same day possible</td><td>1–3 business days</td></tr>
+<tr><td>Private-party purchase</td><td>1–3 business days</td><td>3–10 business days</td></tr>
+<tr><td>Full financial underwriting</td><td>3–10 business days</td><td>1–3 weeks</td></tr>
+</tbody>
+</table>
+</div>
+<p class="efg-note">Indicative planning estimates, not guaranteed service levels.</p>
+<h3 id="mca-process">MCA process</h3>
+<ol>
+<li>Application and bank statements</li>
+<li>Cash flow review</li>
+<li>Approval</li>
+<li>Contracts and bank verification</li>
+<li>Fund merchant</li>
+</ol>
+<h3 id="equipment-finance-process">Equipment finance process</h3>
+<ol>
+<li>Application and quote</li>
+<li>Credit and collateral review</li>
+<li>Approval</li>
+<li>Seller, title, insurance and delivery verification</li>
+<li>Fund seller</li>
+</ol>
+<h2 id="private-party-purchases-and-sale-leasebacks">Private-party purchases and sale-leasebacks</h2>
+<p>A purchase from a private seller adds work to the file. Private-party sales may require a signed bill of sale, seller identification, ownership records, serial number or VIN, lien payoff, photographs and an independent valuation or inspection. A merchant who already owns equipment has more structures to choose from.</p>
+<div class="table-wrap table-wrap--narrow" role="region" aria-label="Alternative structures" tabindex="0">
+<table>
+<thead><tr><th scope="col">Structure</th><th scope="col">Use case</th></tr></thead>
+<tbody>
+<tr><td>Private-party financing</td><td>Lender verifies and pays the seller directly.</td></tr>
+<tr><td>Sale-leaseback</td><td>Merchant sells owned equipment to a financing company and leases it back.</td></tr>
+<tr><td>Cash-out refinance</td><td>Borrow against equity in equipment already owned.</td></tr>
+<tr><td>Purchase reimbursement</td><td>Finance a recently acquired asset under an eligible program.</td></tr>
+</tbody>
+</table>
+</div>
+<div class="efg-callout">
+<p><strong>Cash-only seller?</strong> Establish whether the seller means physical cash or simply payment in full. If physical cash is mandatory, consider financing existing merchant-owned equipment. Do not promise reimbursement after purchase without prior lender approval.</p>
+</div>
+<p>A sale-leaseback turns owned equipment into working capital. The calculator opens on a $100,000 verified equipment value, a $20,000 existing loan payoff, a 75% illustrative advance rate and $1,000 in estimated fees. That gives $75,000 in gross proceeds, $21,000 in lien payoff and fees, and $54,000 in potential net working capital proceeds.</p>
+<div class="efg-panel efg-tool">
+<h3>Sale-leaseback proceeds calculator</h3>
+<div id="slbControls"></div>
+<div class="efg-minor"><span>Gross proceeds</span><output id="slbGross"></output></div>
+<div class="efg-minor"><span>Lien payoff and fees</span><output id="slbDeductions"></output></div>
+<p class="efg-label">Potential net working capital proceeds</p>
+<output class="efg-metric" id="slbNet"></output>
+<p><output id="slbShortfall"></output></p>
+</div>
+<p class="efg-note">Subject to lender eligibility, ownership verification, lien release, valuation and lease terms. This calculator estimates proceeds, not lease payments.</p>
+<h2 id="broker-qualification-checklist">Broker qualification checklist</h2>
+<p>Cover these 19 questions before you submit the deal. Tick each one as you go, then copy the list into the file.</p>
+<div class="efg-panel">
+<div class="efg-minor efg-js-only"><span id="countLabel">Questions covered</span><output id="count">0 / 19</output></div>
+<progress class="efg-js-only" id="progress" value="0" max="19" aria-labelledby="countLabel"></progress>
+<div class="efg-grid efg-grid--3" id="questions">
+<div>
+<h3>Business and credit</h3>
+<label class="efg-check"><input type="checkbox">How long have you been in business?</label>
+<label class="efg-check"><input type="checkbox">What was annual revenue last year?</label>
+<label class="efg-check"><input type="checkbox">Is the business profitable?</label>
+<label class="efg-check"><input type="checkbox">What is your approximate personal credit score?</label>
+<label class="efg-check"><input type="checkbox">Have you financed comparable equipment before?</label>
+<label class="efg-check"><input type="checkbox">What loans, leases or MCAs are outstanding?</label>
+</div>
+<div>
+<h3>Equipment and seller</h3>
+<label class="efg-check"><input type="checkbox">What equipment are you purchasing?</label>
+<label class="efg-check"><input type="checkbox">Is it new or used?</label>
+<label class="efg-check"><input type="checkbox">What is the make, model, year and price?</label>
+<label class="efg-check"><input type="checkbox">Dealer or private seller?</label>
+<label class="efg-check"><input type="checkbox">Do you have a quote or bill of sale?</label>
+<label class="efg-check"><input type="checkbox">Does the seller own the equipment free and clear?</label>
+<label class="efg-check"><input type="checkbox">Will the seller accept a wire transfer?</label>
+</div>
+<div>
+<h3>Financials and structure</h3>
+<label class="efg-check"><input type="checkbox">Are two years of tax returns available?</label>
+<label class="efg-check"><input type="checkbox">Are current financial statements available?</label>
+<label class="efg-check"><input type="checkbox">How much can you put down?</label>
+<label class="efg-check"><input type="checkbox">What monthly payment can the business support?</label>
+<label class="efg-check"><input type="checkbox">When do you need the equipment?</label>
+<label class="efg-check"><input type="checkbox">Do you own any other equipment free and clear?</label>
+</div>
+</div>
+<div class="efg-actions efg-js-only">
+<button type="button" class="btn btn--primary" id="copy">Copy checklist</button>
+<button type="button" class="btn btn--tertiary" id="reset">Reset checklist</button>
+</div>
+<p class="efg-status" id="copyStatus" role="status" aria-live="polite"></p>
+</div>
+<h2 id="separate-equipment-and-working-capital-needs">Separate equipment and working capital needs</h2>
+<p>A merchant requires $150,000: $110,000 for a truck and $40,000 for operating expenses. Fund the whole amount as an MCA at a 1.35 factor over 9 estimated months and the average remittance is $22,500 a month. Split the request and the merchant pays $2,447 a month on a $110,000 equipment loan at 12% over 60 months, plus $6,000 a month on a $40,000 MCA at the same factor and duration. The combined commitment is $8,447 a month.</p>
+<div class="efg-panel">
+<div class="efg-stack" aria-hidden="true"><span style="width:73.333%"></span><span style="width:26.667%"></span></div>
+<div class="efg-key efg-label" aria-hidden="true"><span><i></i>Equipment $110,000</span><span><i class="efg-key--mca"></i>Working capital $40,000</span></div>
+<div class="efg-grid">
+<div>
+<h3>$110,000 equipment loan</h3>
+<p>12% annual interest, 60 months</p>
+<output class="efg-metric" id="combinedLoan">$2,447</output>
+<p class="efg-label">Monthly payment</p>
+</div>
+<div>
+<h3>$40,000 MCA</h3>
+<p>1.35 factor, 9 estimated months</p>
+<span class="efg-metric">$6,000</span>
+<p class="efg-label">Average monthly remittance</p>
+</div>
+</div>
+<div class="efg-barrow"><span>MCA only</span><div class="efg-track" aria-hidden="true"><div class="efg-fill efg-fill--mca" style="width:100%"></div></div><strong>$22,500</strong></div>
+<div class="efg-barrow"><span>Combined</span><div class="efg-track" aria-hidden="true"><div class="efg-fill" id="combinedBar" style="width:37.54%"></div></div><output id="combinedTotal">$8,447</output></div>
+<p class="efg-note">Both lenders must approve the combined obligations. Equipment payments continue beyond the estimated MCA duration. Lower initial monthly payments do not necessarily mean lower total costs.</p>
+</div>
+<h2 id="start-every-conversation-with-three-questions">Start every conversation with three questions</h2>
+<p>The next time a merchant calls for capital, ask these before you pick a product:</p>
+<ol>
+<li>What are you looking to accomplish with the capital?</li>
+<li>Are you purchasing equipment or funding operating expenses?</li>
+<li>Do you currently own equipment that could be used to raise additional capital?</li>
+</ol>
+<p>The answers tell you whether the deal is an MCA, an equipment loan, a sale-leaseback or a combination.</p>
+<p class="efg-note efg-footer">Broker education only. All rates, terms, advance rates, credit tiers and turnaround times are illustrative, not financing offers or lender-specific commitments.</p>
+</div>
+<script src="/scripts/equipment-finance-guide.js" defer></script>
+</div><div class="author-box"><div><p class="meta">written by</p><p><a href="/authors/john-lynch">John Lynch</a></p></div></div></div></div></div></article><section class="section section--layer" aria-labelledby="similar-title"><div class="container"><div class="inner"><h2 class="section-title" id="similar-title">Similar posts</h2><p class="copy">Our latest insights into fintech, credit, and small business.</p><ul class="post-grid post-grid--3 mt-7"><li><a class="post-card" href="/blog/credit-decision-engine-small-business-lending"><div class="post-card__img"><img src="/images/scorecard/q01-editorial.webp" alt="" loading="lazy" decoding="async" width="640" height="360"></div><div class="post-card__body"><p class="post-card__tag">Automated Credit Decisioning</p><h3 class="post-card__title">A Guide to Credit Decision Engines for Small Business Lenders</h3><div class="post-card__meta"><span class="post-card__author"><span>December 2, 2026</span></span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18 6l-1.43 1.393L24.15 15H4v2h20.15l-7.58 7.573L18 26l10-10L18 6z" fill-rule="evenodd"></path></svg></div></div></a></li><li><a class="post-card" href="/blog/automating-merchant-cash-advance-underwriting"><div class="post-card__img"><img src="/images/scorecard/q04-editorial.webp" alt="" loading="lazy" decoding="async" width="640" height="360"></div><div class="post-card__body"><p class="post-card__tag">Automated Credit Decisioning</p><h3 class="post-card__title">Automating Merchant Cash Advance Underwriting</h3><div class="post-card__meta"><span class="post-card__author"><span>December 2, 2026</span></span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18 6l-1.43 1.393L24.15 15H4v2h20.15l-7.58 7.573L18 26l10-10L18 6z" fill-rule="evenodd"></path></svg></div></div></a></li><li><a class="post-card" href="/blog/bank-statement-scrubbing-vs-cash-flow-underwriting"><div class="post-card__img"><img src="/images/scorecard/q06-editorial.webp" alt="" loading="lazy" decoding="async" width="640" height="360"></div><div class="post-card__body"><p class="post-card__tag">Alternative Data</p><h3 class="post-card__title">Bank Statement Scrubbing vs. Cash Flow Underwriting</h3><div class="post-card__meta"><span class="post-card__author"><span>December 2, 2026</span></span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18 6l-1.43 1.393L24.15 15H4v2h20.15l-7.58 7.573L18 26l10-10L18 6z" fill-rule="evenodd"></path></svg></div></div></a></li></ul></div></div></section></main><footer class="site-footer"><div class="container"><div class="inner footer-grid"><div><a class="brand" href="/" aria-label="Qedet home"><span class="brand__mark" aria-hidden="true"></span><span aria-hidden="true">Qedet</span></a></div><nav aria-labelledby="footer-links"><h2 id="footer-links" class="visually-hidden">Qedet</h2><ul><li><a href="https://workspace.qedet.com">Login</a></li><li><a href="https://calendly.com/qedet/30min">Book A Demo</a></li></ul></nav><div><h2>Mailing Address</h2><address>244 Madison Avenue<br>#4000<br>New York, NY 10016<br></address></div></div><div class="inner footer-bottom"><span>© All rights reserved.</span><span>Qedet - A SYH Strategies Product</span></div></div></footer><script type="module">var e=`.kicker, .section-title, .page-title, .post-grid > *, .stats > div, .media-frame, .video-frame, .feature-visual, .carbon-card, .rule-list > li, .quote-panel, .bottom-three > div, .contact-card, .so-toc li, .pw`,t=document.documentElement,n=Array.from(document.querySelectorAll(e)).filter(e=>!e.closest(`.hero`)),r=e=>e.classList.add(`is-revealed`);if(document.querySelectorAll(`.hero :is(`+e+`)`).forEach(r),!(`IntersectionObserver`in window))n.forEach(r);else{let e=new IntersectionObserver(t=>{let n=0;for(let i of t){if(!i.isIntersecting)continue;let t=i.target;t.style.setProperty(`--reveal-delay`,`${Math.min(n++,5)*70}ms`),r(t),e.unobserve(t)}},{rootMargin:`0px 0px -40px 0px`,threshold:0});n.forEach(t=>e.observe(t))}t.classList.add(`reveal-ready`);</script></body></html>
