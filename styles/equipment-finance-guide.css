@@ -93,3 +93,7 @@
   .efg-barrow { grid-template-columns: 5rem minmax(0, 1fr) 4.75rem; gap: var(--cds-spacing-03); }
   .efg-minor { flex-wrap: wrap; }
 }
+
+/* Broker talk track asides (expanded guide) */
+.efg .efg-talk { margin: var(--cds-spacing-05) 0 var(--cds-spacing-06); }
+.efg .efg-talk .efg-label { margin: 0 0 var(--cds-spacing-03); color: #7aa2ff; }
